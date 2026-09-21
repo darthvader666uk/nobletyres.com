@@ -8,3 +8,21 @@ node_modules
 _vendor
 *.Identifier
 package-lock.json
+# Local AI Unit test setup
+.claude
+.codegpt
+.agents
+.cursor
+.claude-config
+.wellread
+.ncp
+.mcp
+.github/copilot-instructions.md
+
+.clinerules
+.opencode
+.windsurf
+.graymatter
+.vscode
+
+.config
