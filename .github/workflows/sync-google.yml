@@ -1,9 +1,8 @@
 name: Sync hours and reviews from Google
 
 on:
-  # Paused until the Google key is set up. To switch on, uncomment the two schedule lines.
-  # schedule:
-  #   - cron: "17 5 * * *"   # every day, 05:17 UTC
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
   workflow_dispatch:        # "Run workflow" button for a manual check
 
 permissions:
