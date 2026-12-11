@@ -1,72 +1,12 @@
-<footer id="colophon" class="site-footer" role="contentinfo" itemscope itemtype="http://schema.org/WPFooter">
-    <div class="footer-connect">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-8 offset-md-2 col-sm-12 offset-md-0">
-                    <!-- Business Information -->
-                    <div class="footer-business-info" itemscope itemtype="http://schema.org/AutoRepair">
-                        <h3 itemprop="name">Noble Tyres & Exhausts LTD</h3>
-                        <address itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-                            <span itemprop="streetAddress">Unit 3 C1 Trade Park, Aberaman</span><br>
-                            <span itemprop="addressLocality">Aberdare</span><br>
-                            <span itemprop="postalCode">CF44 6DA</span>
-                        </address>
-                        <p>Tel: <a href="tel:01685874476" itemprop="telephone">01685 874476</a></p>
-                        <div itemprop="openingHoursSpecification" itemscope itemtype="http://schema.org/OpeningHoursSpecification">
-                            <h4>Opening Hours:</h4>
-                            <ul>
-                                {%- for d in site.data.hours.days %}
-                                <li>{{ d.name }}: {% if d.closed %}Closed{% else %}{% for p in d.periods %}{{ p.opens }}-{{ p.closes }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</li>
-                                {%- endfor %}
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Social Links -->
-                    <div class="footer-social">
-                        <h4 class="follow-heading">Follow Us on Social Media</h4>
-                        <div class="footer-social-icons">
-                            <a target="_blank"
-                               href="https://www.facebook.com/pg/nobletyres"
-                               title="Follow Noble Tyres on Facebook"
-                               rel="noopener"
-                               aria-label="Facebook">
-                                <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                            </a>
-                            <a target="_blank"
-                               href="https://twitter.com/NobleTyres"
-                               title="Follow Noble Tyres on Twitter"
-                               rel="noopener"
-                               aria-label="Twitter">
-                                <i class="fab fa-twitter" aria-hidden="true"></i>
-                            </a>
-                            <a target="_blank"
-                               href="https://www.google.com/maps?cid=10665307309080616806"
-                               title="Find Noble Tyres on Google Maps"
-                               rel="noopener"
-                               aria-label="Google Maps">
-                                <i class="fab fa-google" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Copyright Section -->
-    <div class="site-info">
-        <div class="container">
-            <div class="btt">
-                <a class="back-to-top"
-                   href="#page"
-                   title="Back To Top"
-                   aria-label="Scroll back to top">
-                    <i class="fa fa-angle-double-up" aria-hidden="true"></i>
-                </a>
-            </div>
-            <p>&copy; {% assign currentYear = 'now' | date: "%Y" %}{{ currentYear }} Noble Tyres & Exhausts LTD.
-               All rights reserved. <a href="/sitemap.xml">Sitemap</a></p>
-        </div>
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <p><strong>Noble Tyres &amp; Exhausts LTD</strong><br>
+            Unit 3 C1 Trade Park, Aberaman, Aberdare CF44 6DA<br>
+            <a href="tel:+441685874476">01685 874476</a></p>
+        <p class="footer-links">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Noble+Tyres+%26+Exhausts+LTD+Unit+3+C+1+Trade+Park,+Aberdare+CF44+6DA,+United+Kingdom" rel="noopener" target="_blank">Google Maps</a>
+            <a href="/sitemap.xml">Sitemap</a>
+        </p>
+        <p class="copy">&copy; {{ 'now' | date: "%Y" }} Noble Tyres &amp; Exhausts LTD. All rights reserved.</p>
     </div>
 </footer>

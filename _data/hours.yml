@@ -1,29 +1,27 @@
-# Copied from Google Business Profile every day by .github/workflows/sync-hours.yml.
+# Copied from Google Business Profile every day by .github/workflows/sync-google.yml.
 # Change the hours in Google, not here: this file is overwritten.
 days:
   - name: Monday
     periods:
       - opens: "08:30"
-        closes: "17:30"
+        closes: "17:00"
   - name: Tuesday
     periods:
       - opens: "08:30"
-        closes: "17:30"
+        closes: "17:00"
   - name: Wednesday
     periods:
       - opens: "08:30"
-        closes: "17:30"
+        closes: "17:00"
   - name: Thursday
     periods:
       - opens: "08:30"
-        closes: "17:30"
+        closes: "17:00"
   - name: Friday
     periods:
       - opens: "08:30"
-        closes: "17:30"
+        closes: "17:00"
   - name: Saturday
-    periods:
-      - opens: "08:30"
-        closes: "12:30"
+    closed: true
   - name: Sunday
     closed: true

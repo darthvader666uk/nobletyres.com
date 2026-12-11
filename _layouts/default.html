@@ -20,13 +20,10 @@
     <meta name="geo.position" content="51.69669330009156;-3.417500084654438">
     <meta name="ICBM" content="51.69669330009156, -3.417500084654438">
     <meta name="format-detection" content="telephone=yes">
-    <meta name="theme-color" content="#004d99">
+    <meta name="theme-color" content="#1b2340">
 
     <!-- Resource Hints -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -37,15 +34,15 @@
             "image": {
                 "@type": "ImageObject",
                 "url": "https://nobletyres.com/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp",
-                "width": "1200",
-                "height": "630"
+                "width": "1600",
+                "height": "1200"
             },
             "description": "Expert car garage in Aberdare offering MOT testing from £35, tyre fitting, brake repairs and servicing. Family-run with IMI certified technicians.",
             "@id": "https://nobletyres.com",
             "url": "https://nobletyres.com",
             "telephone": "01685874476",
             "priceRange": "££",
-            "hasMap": "https://www.google.com/maps?cid=10665307309080616806",
+            "hasMap": "https://www.google.com/maps/search/?api=1&query=Noble+Tyres+%26+Exhausts+LTD+Unit+3+C+1+Trade+Park,+Aberdare+CF44+6DA,+United+Kingdom",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Unit 3 C1 Trade Park, Aberaman",
@@ -89,8 +86,9 @@
                 }
             },
             "sameAs": [
-                "https://www.facebook.com/pg/nobletyres",
-                "https://www.google.com/maps?cid=10665307309080616806"
+                "https://www.approvedgarages.co.uk/garage/noble-tyre-exhausts",
+                "https://www.regit.cars/car-servicing/noble-tyre-exhausts-aberdare-rhondda-cynon-taf",
+                "https://www.google.com/maps/search/?api=1&query=Noble+Tyres+%26+Exhausts+LTD+Unit+3+C+1+Trade+Park,+Aberdare+CF44+6DA,+United+Kingdom"
             ]
         }
         </script>
@@ -101,8 +99,8 @@
     <meta property="og:description" content="{{ page.description | default: 'Expert car garage in Aberdare offering MOT testing from £35, tyre fitting, brake repairs and servicing. Family-run with IMI certified technicians.' }}">
     <meta property="og:url" content="{{ site.url }}{{ page.url }}">
     <meta property="og:image" content="{{ site.url }}/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="1200">
     <meta property="og:image:type" content="image/webp">
     <meta property="og:site_name" content="Noble Tyres & Exhausts">
     <meta property="og:locale" content="en_GB">
@@ -118,17 +116,13 @@
     <meta name="twitter:description" content="{{ page.description }}">
     <meta name="twitter:image" content="{{ site.url }}/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp">
 
-    <!-- CSS: icons load without blocking, site styles in one file -->
-    <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" id="fontawesome" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <noscript><link rel="stylesheet" id="fontawesome" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" /></noscript>
-    <link rel="stylesheet" id="onepress-fonts-css" href="https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700,800%7COpen+Sans:300,300italic,400,400italic,600,600italic,700,700italic&amp;display=swap" crossorigin="anonymous">
-    <link rel="stylesheet" href="./css/site.min.css">
+    <!-- CSS: small enough to inline, so no render-blocking request. Edit _includes/main.css -->
+    <style>{% include main.css %}</style>
 
     <!-- Favicons -->
-    <link rel="icon" href="./images/favicon32x32.webp" sizes="32x32" type="image/webp">
-    <link rel="icon" href="./images/favicon192x192.webp" sizes="192x192" type="image/webp">
-    <link rel="apple-touch-icon" href="./images/favicon180x180.webp">
-    <meta name="theme-color" content="#004d99">
+    <link rel="icon" href="/images/favicon32x32.webp" sizes="32x32" type="image/webp">
+    <link rel="icon" href="/images/favicon192x192.webp" sizes="192x192" type="image/webp">
+    <link rel="apple-touch-icon" href="/images/favicon180x180.webp">
 
     <!-- Analytics with Enhanced Privacy -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3QBWP2GB2L"></script>
@@ -145,27 +139,14 @@
     </script>
 </head>
 
-<body class="home" itemscope itemtype="http://schema.org/WebPage">
-    <a class="skip-link screen-reader-text" href="#main">Skip to content</a>
-    <!-- header -->
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
     {% include header.html %}
 
-    <!-- Main index -->
-    <!-- <main id="main" role="main"> -->
-    <main id="main" class="site-main" role="main">
+    <main id="main">
         {{ content }}
     </main>
 
-    <!-- footer -->
     {% include footer.html %}
-
-    <!-- Existing JavaScript -->
-    <script type="text/javascript" src="./js/jquery.min.js" id="jquery-core-js"></script>
-    <script type="text/javascript" src="./js/jquery-migrate.min.js" id="jquery-migrate-js" defer data-deferred="1"></script>
-    <script type="text/javascript" src="./js/isotope.pkgd.min.js" id="onepress-gallery-masonry-js" defer data-deferred="1"></script>
-    <script type="text/javascript" id="onepress-theme-js-extra" src="data:text/javascript;base64,dmFyIG9uZXByZXNzX2pzX3NldHRpbmdzPXsib25lcHJlc3NfZGlzYWJsZV9hbmltYXRpb24iOiIiLCJvbmVwcmVzc19kaXNhYmxlX3N0aWNreV9oZWFkZXIiOiIiLCJvbmVwcmVzc192ZXJ0aWNhbF9hbGlnbl9tZW51IjoiIiwiaGVyb19hbmltYXRpb24iOiJmbGlwSW5YIiwiaGVyb19zcGVlZCI6IjUwMDAiLCJoZXJvX2ZhZGUiOiI3NTAiLCJzdWJtZW51X3dpZHRoIjoiMCIsImhlcm9fZHVyYXRpb24iOiI1MDAwIiwiaGVyb19kaXNhYmxlX3ByZWxvYWQiOiIiLCJkaXNhYmxlZF9nb29nbGVfZm9udCI6IiIsImlzX2hvbWUiOiIiLCJnYWxsZXJ5X2VuYWJsZSI6IjEiLCJpc19ydGwiOiIiLCJwYXJhbGxheF9zcGVlZCI6IjAuNSJ9" defer></script>
-    <script type="text/javascript" src="./js/theme-all.min.js" id="onepress-theme-js" defer data-deferred="1"></script>
-    <script type="text/javascript" id="jquery.bully-js-extra" src="data:text/javascript;base64,dmFyIE9uZXByZXNzX0J1bGx5PXsiZW5hYmxlX2xhYmVsIjoiMSIsImRpc2FibGVfbW9iaWxlIjoiIiwic2VjdGlvbnMiOnsiaGVybyI6eyJpZCI6Imhlcm8iLCJfaWQiOiJoZXJvIiwiaW52ZXJzZSI6ITEsImVuYWJsZSI6ITEsInRpdGxlIjoiSG9tZSJ9LCJzZXJ2aWNlcyI6eyJpZCI6InNlcnZpY2VzIiwiX2lkIjoiZmVhdHVyZXMiLCJpbnZlcnNlIjohMSwiZW5hYmxlIjohMSwidGl0bGUiOiJPdXIgU2VydmljZXMifSwiYWJvdXQiOnsiaWQiOiJhYm91dCIsIl9pZCI6ImFib3V0IiwiaW52ZXJzZSI6ITEsImVuYWJsZSI6ITEsInRpdGxlIjoiQWJvdXQgVXMifSwicHJvZHVjdHMiOnsiaWQiOiJwcm9kdWN0cyIsIl9pZCI6InNlcnZpY2VzIiwiaW52ZXJzZSI6ITEsImVuYWJsZSI6ITEsInRpdGxlIjoiT3VyIFByb2R1Y3RzIn0sImNvbnRhY3QiOnsiaWQiOiJjb250YWN0IiwiX2lkIjoiY29udGFjdCIsImludmVyc2UiOiExLCJlbmFibGUiOiExLCJ0aXRsZSI6IkdldCBpbiB0b3VjaCJ9fX0=" defer></script>
-    <script type="text/javascript" src="./js/jquery.bully.js" id="jquery.bully-js" defer data-deferred="1"></script>
 </body>
 </html>
