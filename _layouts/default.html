@@ -8,17 +8,15 @@
     <!-- Primary Meta Tags -->
     <title>{{ page.title | default: "Noble Tyres & Exhausts | Car Garage Aberdare | MOT Testing from £35" }}</title>
     <meta name="description" content="{{ page.description | default: 'Expert car garage in Aberdare offering MOT testing from £35, tyre fitting, brake repairs and servicing. Family-run with IMI certified technicians. Call 01685 874476.' }}">
-    <meta name="keywords" content="car garage Aberdare, MOT testing, tyre fitting, brake repairs, car servicing, Noble Tyres">
     <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 
     <!-- Additional Meta Tags -->
     <meta name="robots" content="index, follow">
-    <meta name="revisit-after" content="7 days">
     <meta name="author" content="Noble Tyres & Exhausts LTD">
     <meta name="geo.region" content="GB-WLS">
     <meta name="geo.placename" content="Aberdare">
-    <meta name="geo.position" content="51.69669330009156;-3.417500084654438">
-    <meta name="ICBM" content="51.69669330009156, -3.417500084654438">
+    <meta name="geo.position" content="51.696547;-3.417543">
+    <meta name="ICBM" content="51.696547, -3.417543">
     <meta name="format-detection" content="telephone=yes">
     <meta name="theme-color" content="#1b2340">
 
@@ -29,8 +27,9 @@
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "AutoRepair",
+            "@type": ["AutoRepair", "TireShop"],
             "name": "Noble Tyres & Exhausts",
+            "legalName": "Noble Tyres & Exhausts LTD",
             "image": {
                 "@type": "ImageObject",
                 "url": "https://nobletyres.com/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp",
@@ -38,9 +37,9 @@
                 "height": "1200"
             },
             "description": "Expert car garage in Aberdare offering MOT testing from £35, tyre fitting, brake repairs and servicing. Family-run with IMI certified technicians.",
-            "@id": "https://nobletyres.com",
+            "@id": "https://nobletyres.com/#business",
             "url": "https://nobletyres.com",
-            "telephone": "01685874476",
+            "telephone": "+441685874476",
             "priceRange": "££",
             "hasMap": "https://www.google.com/maps/search/?api=1&query=Noble+Tyres+%26+Exhausts+LTD+Unit+3+C+1+Trade+Park,+Aberdare+CF44+6DA,+United+Kingdom",
             "address": {
@@ -53,8 +52,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 51.69669330009156,
-                "longitude": -3.417500084654438
+                "latitude": 51.696547,
+                "longitude": -3.417543
             },
             "openingHoursSpecification": [
                 {%- assign first = true %}
@@ -63,14 +62,29 @@
                 {%- assign first = false %}
                 {%- endfor %}{% endfor %}
             ],
-            "serviceArea": {
-                "@type": "GeoCircle",
-                "geoMidpoint": {
-                    "@type": "GeoCoordinates",
-                    "latitude": 51.69669330009156,
-                    "longitude": -3.417500084654438
-                },
-                "geoRadius": "16093.4"
+            "areaServed": [
+                {"@type": "City", "name": "Aberdare"},
+                {"@type": "Place", "name": "Aberaman"},
+                {"@type": "Place", "name": "Cwmbach"},
+                {"@type": "Place", "name": "Trecynon"},
+                {"@type": "Place", "name": "Hirwaun"},
+                {"@type": "Place", "name": "Mountain Ash"},
+                {"@type": "Place", "name": "Cynon Valley"}
+            ],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Garage services",
+                "itemListElement": [
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Class 4 MOT testing"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": "35.00", "priceCurrency": "GBP"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tyres"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Exhaust repairs and replacement"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Car servicing and repairs"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brakes"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wheel alignment (tracking)"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Diagnostics"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Clutches"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "TPMS sensors"}}
+                ]
             },
             "potentialAction": {
                 "@type": "ReserveAction",
@@ -88,7 +102,7 @@
             "sameAs": [
                 "https://www.approvedgarages.co.uk/garage/noble-tyre-exhausts",
                 "https://www.regit.cars/car-servicing/noble-tyre-exhausts-aberdare-rhondda-cynon-taf",
-                "https://www.google.com/maps/search/?api=1&query=Noble+Tyres+%26+Exhausts+LTD+Unit+3+C+1+Trade+Park,+Aberdare+CF44+6DA,+United+Kingdom"
+                "https://maps.google.com/?cid=666501334340793430"
             ]
         }
         </script>
@@ -98,10 +112,11 @@
     <meta property="og:title" content="{{ page.title | default: 'Noble Tyres & Exhausts | Car Garage Aberdare | MOT Testing from £35' }}">
     <meta property="og:description" content="{{ page.description | default: 'Expert car garage in Aberdare offering MOT testing from £35, tyre fitting, brake repairs and servicing. Family-run with IMI certified technicians.' }}">
     <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-    <meta property="og:image" content="{{ site.url }}/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp">
-    <meta property="og:image:width" content="1600">
-    <meta property="og:image:height" content="1200">
-    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image" content="{{ site.url }}/images/noble-tyres-aberdare-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Front of the Noble Tyres &amp; Exhausts garage in Aberaman, Aberdare">
     <meta property="og:site_name" content="Noble Tyres & Exhausts">
     <meta property="og:locale" content="en_GB">
     <meta property="business:contact_data:street_address" content="Unit 3 C1 Trade Park, Aberaman">
@@ -114,7 +129,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ page.title | default: 'Noble Tyres & Exhausts | Car Garage Aberdare' }}">
     <meta name="twitter:description" content="{{ page.description }}">
-    <meta name="twitter:image" content="{{ site.url }}/images/noble-tyres-and-exhaust-front-garage-aberaman-aberdare.webp">
+    <meta name="twitter:image" content="{{ site.url }}/images/noble-tyres-aberdare-share.jpg">
 
     <!-- CSS: small enough to inline, so no render-blocking request. Edit _includes/main.css -->
     <style>{% include main.css %}</style>

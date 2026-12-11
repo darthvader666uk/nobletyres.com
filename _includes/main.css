@@ -34,11 +34,14 @@ a:hover{color:var(--red)}
 .nav a:hover{color:var(--yellow)}
 .header-call{padding:.5rem 1rem}
 @media (max-width:760px){
-  .header-inner{gap:.4rem 1rem}
-  .brand{font-size:1.05rem}
-  .header-call{margin-left:auto;font-size:.9rem}
+  .header-inner{gap:.4rem .6rem}
+  .brand{font-size:1rem;line-height:1.15}
+  .brand span{display:block}
+  .header-call{margin-left:auto;font-size:.95rem;padding:.55rem .9rem;white-space:nowrap}
   .nav{order:3;width:100%;margin:0;justify-content:space-between;font-size:.95rem}
 }
+@media (max-width:374px){.call-word{display:none}}
+@media (max-width:359px){.hero-actions .btn-ghost{font-size:.9rem;padding-left:.3rem;padding-right:.3rem}.brand{font-size:.9rem}.header-call{font-size:.8rem;padding:.45rem .6rem}.nav{font-size:.85rem}}
 
 .hero{background:var(--navy);color:#fff}
 .hero-inner{display:grid;gap:2rem;align-items:center;padding-top:2.5rem;padding-bottom:2.5rem}
@@ -51,6 +54,7 @@ a:hover{color:var(--red)}
 .member-badge{display:inline-flex;align-items:center;background:#fff;border-radius:var(--radius);padding:.4rem .75rem;transition:transform .15s}
 .member-badge:hover{transform:translateY(-2px)}
 .member-badge img{width:110px;height:auto}
+@media (max-width:560px){.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.hero-actions .btn{text-align:center;padding-left:.5rem;padding-right:.5rem}.hero-actions .btn-red{grid-column:1/-1;font-size:1.1rem;padding-top:.9rem;padding-bottom:.9rem}.member-badge{justify-content:center;height:100%}}
 .hero-img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 @media (min-width:900px){.hero-inner{grid-template-columns:1.15fr 1fr;padding-top:4rem;padding-bottom:4rem}}
 
@@ -104,3 +108,4 @@ address{font-style:normal;margin-bottom:1.5rem;color:#e3e6ef}
 .site-footer a{color:#fff}
 .footer-links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
 .copy{margin:0;font-size:.85rem}
+.faq{max-width:48em}.faq details{border-bottom:1px solid var(--line);padding:1rem 0}.faq summary{cursor:pointer;font-weight:700;color:var(--navy)}.faq details p{margin:.75rem 0 0;color:var(--muted)}
