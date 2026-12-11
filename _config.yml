@@ -6,7 +6,6 @@ baseurl: ""
 
 # Add these SEO settings
 author: Noble Tyres & Exhausts Ltd
-logo: /assets/images/logo.webp
 locale: en_GB
 timezone: Europe/London
 
@@ -19,33 +18,18 @@ social:
 business:
   name: Noble Tyres & Exhausts Ltd
   address:
-    street: Aberaman Industrial Estate
+    street: Unit 3 C1 Trade Park, Aberaman
     city: Aberdare
     region: Wales
     postcode: CF44 6DA
-  phone: "01685 871177"
+  phone: "01685 874476"
   email: info@nobletyres.com
-  opening_hours:
-    - "Monday-Friday: 8:30-17:30"
-    - "Saturday: 8:30-12:30"
-    - "Sunday: Closed"
 
 # SEO plugins
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
-
-# Navigation (use .html extension for better SEO)
-navigation:
-    - title: Home
-      url: /index.html
-    - title: Services
-      url: /services.html
-    - title: About
-      url: /about.html
-    - title: Contact
-      url: /contact.html
 
 google_analytics: "G-3QBWP2GB2L"
 
@@ -78,11 +62,16 @@ buttons:
     text: "#ffffff"
     hover: "#cc0000"
 
+# Keep search engine verification files out of the sitemap
 defaults:
   - scope:
-      path: ""
+      path: "googleaf7db2c528413860.html"
     values:
-      image: /assets/images/default-share.webp
+      sitemap: false
+  - scope:
+      path: "yandex_be7d793bf1e7f461.html"
+    values:
+      sitemap: false
 
 compress_html:
   clippings: all

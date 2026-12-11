@@ -15,9 +15,9 @@
                         <div itemprop="openingHoursSpecification" itemscope itemtype="http://schema.org/OpeningHoursSpecification">
                             <h4>Opening Hours:</h4>
                             <ul>
-                                <li>Monday-Friday: 8:30-17:30</li>
-                                <li>Saturday: 8:30-12:30</li>
-                                <li>Sunday: Closed</li>
+                                {%- for d in site.data.hours.days %}
+                                <li>{{ d.name }}: {% if d.closed %}Closed{% else %}{% for p in d.periods %}{{ p.opens }}-{{ p.closes }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</li>
+                                {%- endfor %}
                             </ul>
                         </div>
                     </div>
